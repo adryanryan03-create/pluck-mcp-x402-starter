@@ -1,0 +1,60 @@
+== url-markdown ==
+{
+  "url": "https://example.com/",
+  "title": "Example Domain",
+  "description": "",
+  "canonical": null,
+  "price": null,
+  "currency": null,
+  "headings": [],
+  "markdown": "Example Domain \n \nThis domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+  "links": [],
+  "jsonLdTypes": [],
+  "wordCount": 27,
+  "latencyMs": 20
+}
+== email-verify ==
+{
+  "email": "hello@example.com",
+  "validSyntax": true,
+  "deliverableLikely": true,
+  "domain": "example.com",
+  "mxFound": true,
+  "mxRecords": [
+    ""
+  ],
+  "disposable": false,
+  "freeProvider": false,
+  "roleAccount": true,
+  "emailProvider": "Custom / Self-Hosted",
+  "score": 90,
+  "verdict": "deliverable_role",
+  "latencyMs": 2
+}
+== domain-intel ==
+{
+  "domain": "example.com",
+  "httpsReachable": true,
+  "httpStatus": 200,
+  "finalUrl": "https://example.com/",
+  "serverHeader": "cloudflare",
+  "poweredBy": null,
+  "dnsProvider": "Cloudflare",
+  "aRecords": [
+    "172.66.147.243",
+    "104.20.23.154"
+  ],
+  "mxRecords": [
+    ""
+  ],
+  "nsRecords": [
+    "elliott.ns.cloudflare.com",
+    "hera.ns.cloudflare.com"
+  ],
+  "hasSpf": true,
+  "spfRecord": "v=spf1 -all",
+  "hasDmarc": true,
+  "dmarcRecord": "v=DMARC1;p=reject;sp=reject;adkim=s;aspf=s",
+  "securityScore": 100,
+  "latencyMs": 12
+}

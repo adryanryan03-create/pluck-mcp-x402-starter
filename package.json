@@ -1,0 +1,1 @@
+{"description":"Starter kit for Pluck MCP + x402 ecommerce / TikTok Shop agent APIs (free preview, no key)","engines":{"node":">=18"},"license":"MIT","name":"pluck-mcp-x402-starter","scripts":{"example":"node examples/url-markdown.js https://example.com"},"type":"module","version":"1.0.0"}
